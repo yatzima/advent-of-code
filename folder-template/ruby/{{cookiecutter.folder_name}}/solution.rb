@@ -1,20 +1,10 @@
-def load_data(filename: str = 'input.txt') -> list:
-    with open(filename, 'r') as f:
-        data = f.read().splitlines()
-    return data
-    
+# Read file
+filename = 'input.txt'
+# filename = 'sample_input.txt'
+File.readlines(filename)
 
-def write_data(solution1: int, solution2: int) -> None:
-    with open('output.txt', 'w') as f:
-        f.write(str(solution1))
-        f.write('\n')
-        f.write(str(solution2))
-
-
-def main():
-    data = load_data()
-    #write_data(s1, s2)
-
-
-if __name__ == '__main__':
-    main()
+# Output solution to output.txt
+File.open('output.txt', 'w') do |file|
+  file.puts 'solution_1'
+  file.puts 'solution_2'
+end
