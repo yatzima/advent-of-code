@@ -9,4 +9,5 @@ dependencies = [
     "cookiecutter>=2.6.0",
     "jupyter>=1.1.1",
     "lab>=8.6",
+    "pytest>=8.4.2",
 ]
